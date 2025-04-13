@@ -1,0 +1,4 @@
+.env
+perfil_selenium/*
+data/*
+__pycache__
