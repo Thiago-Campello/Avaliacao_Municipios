@@ -16,7 +16,7 @@ def baixar_dados_indicadores_previne(navegador, pasta_download, caminho_destino_
 
 
     # Fechar widget de suporte
-    fechar_widget_suporte(navegador)
+    #fechar_widget_suporte(navegador)
 
 
     # Clicar no Botão para baixar XLS dos Indicadores
@@ -46,7 +46,7 @@ def baixar_dados_indicadores_cofinanciamento(navegador, pasta_download, caminho_
 
 
     # Fechar widget de suporte
-    fechar_widget_suporte(navegador)
+    #fechar_widget_suporte(navegador)
 
     navegador.implicitly_wait(1.5)
 
@@ -100,31 +100,7 @@ def baixar_dados_indicadores_cofinanciamento(navegador, pasta_download, caminho_
     navegador.implicitly_wait(1.5)
 
 
-    # Clicar no Botão para baixar XLS dos Escores
-    # try:
-    #     btn_download = espera.until(
-    #         EC.presence_of_element_located((By.XPATH, "//button[contains(@class, 'dropdown-toggle') and normalize-space()='Exportar']"))
-    #     )
-    # except Exception as e:
-    #     print(f"Falhou ao esperar botão EXPORTAR: {e}")
-    #     try:
-    #         # Tentativa sem espera explícita
-    #         btn_download = navegador.find_element(By.XPATH, "//button[contains(@class, 'dropdown-toggle') and normalize-space()='Exportar']")
-    #     except Exception as e:
-    #         print(f"Falhou ao localizar diretamente: {e}")
-    #         btn_download = None
-
-    # # Se encontrou, tenta clicar
-    # if btn_download:
-    #     try:
-    #         btn_download.click()
-    #         print('Clicado normalmente (com .click())')
-    #     except:
-    #         navegador.execute_script("arguments[0].click();", btn_download)
-    #         print('Clicado via JavaScript (com execute_script())')
-    # else:
-    #     print('❌ Não foi possível encontrar o botão EXPORTAR')
-
+    # Clicar no botão XLS para download de dados Cofinanciamento
     try:
         btn_xls = espera.until(
             EC.presence_of_element_located((By.CSS_SELECTOR, 'div.dropdown-files-xls'))

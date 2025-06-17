@@ -75,4 +75,4 @@ def acessar_esusfeedback(navegador, municipio):
 
 
     # Fechar tela de suporte
-    fechar_widget_suporte(navegador)
+    #fechar_widget_suporte(navegador)
